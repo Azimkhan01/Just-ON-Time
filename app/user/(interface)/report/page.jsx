@@ -175,7 +175,12 @@ export default function Page() {
         >
           {loading ? "Generating..." : "Generate Questions"}
         </button>
-            <Link className="text-neutral-500  text-sans tracking-tight text-sm" href={'/user/self'}>Self Help ?</Link>
+        <Link
+          className="text-neutral-500  text-sans tracking-tight text-sm"
+          href={"/user/self"}
+        >
+          Self Help ?
+        </Link>
         {/* Loading Spinner */}
         {loading && (
           <div className="flex justify-center pt-6">

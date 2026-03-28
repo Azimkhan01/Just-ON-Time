@@ -8,9 +8,10 @@ import Image from "next/image";
 async function page({ searchParams }) {
   try {
     await connectDB();
-
+    
     const id = await searchParams?.id || "f3056bd3-a134-4cd6-9b23-31f424e41590";
-
+    console.log(id);
+    
     // 🔥 Use lean() to avoid serialization error
     const data = await Report.find({ user: id }).lean();
 
