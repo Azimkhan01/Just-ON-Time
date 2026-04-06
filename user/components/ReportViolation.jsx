@@ -44,7 +44,7 @@ function ReportViolation() {
         </div>
         <div className="flex justify-center items-center text-3xl md:text-6xl font-extrabold tracking-tight m-2">
           <p>
-            JUST<span className="text-blue-400">-ON-</span>TIME
+            Nyaya Dost
           </p>
         </div>
         <div className="flex justify-center gap-10">
