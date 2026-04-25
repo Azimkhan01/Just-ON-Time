@@ -1,3 +1,4 @@
+import TakeAppointment from "@/components/TakeAppointment";
 import connectDB from "@/lib/connectDB"; // your connection file
 import Helper from "@/models/helper"; // adjust path
 import Link from "next/link";
@@ -71,12 +72,7 @@ export default async function Page() {
               )}
 
               {/* 🔥 Appointment Button */}
-              <Link
-                href={`/user/appointment/${helper._id}`}
-                className="mt-4 block text-center bg-blue-400 hover:bg-blue-500 text-white py-2 rounded-lg transition"
-              >
-                Take Appointment
-              </Link>
+              <TakeAppointment helper={helper}/>
             </div>
           ))}
         </div>

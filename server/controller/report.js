@@ -99,8 +99,10 @@ exports.getHelper = async (req, res) => {
 
 exports.addHelper = async (req, res) => {
   try {
+    console.log("srating ");
+    
     const helperId = req.user.id;
-    // console.log(helperId);
+    console.log(helperId);
     
     const { reportId } = req.body;
 

@@ -126,7 +126,7 @@ export default function Page() {
         {/* Header */}
         <div className="text-center space-y-2">
           <h1 className="text-3xl font-bold tracking-tight">
-            Just<span className="text-blue-500">-on-</span>Time
+            Nyaya Dost
           </h1>
           <p className="text-lg font-semibold">Describe Your Issue</p>
           <p className="text-sm text-gray-500">

@@ -7,7 +7,7 @@ function page() {
         <div>
           {/* <Image/> */}
           <h1 className="text-2xl md:text-4xl lg:text-6xl font-extrabold tracking-tight capitalize">
-            just<span className="text-blue-400">-on-</span>time
+            Nyaya Dost
           </h1>
         </div>
         <div>

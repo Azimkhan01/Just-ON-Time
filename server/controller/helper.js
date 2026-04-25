@@ -2,7 +2,10 @@ const Helper = require("../model/helper");
 
 exports.createHelper = async (req, res) => {
   try {
-    const userId = req.user.userId; // ✅ from auth middleware
+    console.log("starting");
+      
+    const userId = req.user.id; // ✅ from auth middleware
+    console.log(userId);
     
     const {
       name,
